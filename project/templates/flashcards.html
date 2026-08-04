@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Flashcards</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f4f6f8;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .card {
+            background: white;
+            margin: 20px auto;
+            padding: 20px;
+            width: 70%;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<h1>🃏 StudyBuddy AI Flashcards</h1>
+
+<form method="POST">
+
+    <button type="submit">
+        ✨ Generate Flashcards
+    </button>
+
+</form>
+
+{% for card in flashcards %}
+<div class="flashcard">
+    <h3>🃏 Flashcard {{ loop.index }}</h3>
+    <p>{{ card }}</p>
+</div>
+{% endfor %}
+<br>
+
+<a href="/dashboard">
+    Back to Dashboard
+</a>
+
+
+</body>
+</html>

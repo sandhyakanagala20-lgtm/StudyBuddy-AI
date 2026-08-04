@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Upload Notes</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <h1>📄 Upload Your PDF Notes</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+
+        <input type="file" name="pdf" accept=".pdf">
+
+        <br><br>
+
+        <button type="submit">
+            Upload PDF
+        </button>
+
+    </form>
+
+    <br>
+
+    <h3>{{ message }}</h3>
+
+    {% if summary %}
+
+    <h2>PDF Summary</h2>
+
+    <textarea rows="15" cols="80" readonly>{{ summary }}</textarea>
+
+    {% endif %}
+
+    <br><br>
+
+    <a href="/dashboard">⬅ Back to Dashboard</a>
+
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <h1>📝 AI Quiz Generator</h1>
+
+    <form method="POST">
+
+        <button type="submit">
+            Generate Quiz
+        </button>
+
+    </form>
+
+    <br>
+
+    {% if quiz %}
+
+    <h2>Quiz</h2>
+
+    <textarea rows="20" cols="90" readonly>{{ quiz }}</textarea>
+
+    {% endif %}
+
+    <br><br>
+
+    <a href="/dashboard">
+        <button>⬅ Back to Dashboard</button>
+    </a>
+
+</body>
+
+</html>
